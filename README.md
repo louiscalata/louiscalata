@@ -1,8 +1,6 @@
 # Louis Calata
 
-I build tools that keep AI on machines you can touch. I came to software from professional kitchens in San Francisco, and I'm moving into AI infrastructure and developer tooling.
-
-**Studio:** [fortheloveof.studio](https://fortheloveof.studio)
+I build tools for running LLMs on your own machines. I came to software from professional kitchens in San Francisco, and I'm moving into LLM infrastructure and developer tooling.
 
 ## Projects
 
@@ -11,4 +9,8 @@ I build tools that keep AI on machines you can touch. I came to software from pr
 - **[AGIW MCP](https://github.com/louiscalata/agiw-mcp)**: A local MCP server that checks whether your machine is ready and can run one Nisi coding task on models you already have, without reading or writing your project. Remote advice is consent-gated. Latest release: [v0.3.0](https://github.com/louiscalata/agiw-mcp/releases/tag/v0.3.0).
 - **[AGIW Suite](https://github.com/louiscalata/agiw-suite)**: A Mac menu-bar monitor for local models: activity, memory pressure, and explicit load and unload. The latest download is [v1.2.0](https://github.com/louiscalata/agiw-suite/releases/tag/v1.2.0), Developer ID signed and notarized by Apple.
 
-**How I work:** Each of these repositories runs CI on main. The current GPU Link demo builds are not on main yet. I mark unrun checks `NOT_RUN`. I build with coding agents; I decide what to build and what counts as proven.
+## How I work
+
+Each of these repositories runs CI on main. I mark unrun checks `NOT_RUN`. I build with coding agents; I decide what to build and what counts as proven.
+
+**Studio:** [fortheloveof.studio](https://fortheloveof.studio)
